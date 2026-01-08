@@ -4,13 +4,13 @@
     align-items: $align;
     flex-direction: $direction;
     @if $gap != 0 {
-        gap: $gap;
+        gap: $gap; //espacios
     }
 }
 
 @mixin responde-to ($resulution) {
     @if $resulution == mobile {
-        @media (max-width: 860px) {
+        @media (max-width: 860px) { //media-resoluciones y quary condicion a la resolucion
             @content;
         }
     }

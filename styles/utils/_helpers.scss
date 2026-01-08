@@ -1,6 +1,6 @@
 
-@each $key, $prop in $spacings {
-    @for $i from 0 through 12 {
+@each $key, $prop in $spacings {  //por cada m/mr/etc y propiedades aplicar padding 
+    @for $i from 0 through 12 { //por cada index, desde 0 hasta 12
         .#{$key}-#{$i} {
             #{$prop}: $i * 0.25rem
         }
